@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="b7138d15-e4c1-4dbd-86f2-7e6759154406" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/body/Search.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/body/Search.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/EtherWidget/EtherWidget.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/FavoritesWidget/FavoriteWidget.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/GermanMapWidget/GermanMapWidget.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/TVProgramWidget/TVProgramWidget.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/WeatherWidget/WeatherWidget.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/WeatherWidget/WeatherWidget.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/common/Lists/DefinitionsList.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/common/Lists/List.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/common/Lists/List.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/common/Lists/TVProgramsList.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/common/Title/Title.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/footer/Widgets/common/Title/Title.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/header/Ads/Ads.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/header/Ads/Ads.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/header/ExchangeRates/ExchangeRates.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/header/ExchangeRates/ExchangeRates.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/header/Image/Image.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/header/News/News.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/components/header/News/News.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/data/TVPrograms.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/data/currencyRates.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/data/ether.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/data/favoritePages.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/data/germanMapItems.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/data/newsNames.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/data/newsСategories.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/data/searchСategories.jsx" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 7
+}]]></component>
+  <component name="ProjectId" id="316wL6Y6Oxnw6JjWjbWsoUE4oCL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-1d06a55b98c1-74d2a5396914-JavaScript-WS-241.14494.235" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="b7138d15-e4c1-4dbd-86f2-7e6759154406" name="Changes" comment="" />
+      <created>1754857771611</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754857771611</updated>
+      <workItem from="1754857773684" duration="14000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
